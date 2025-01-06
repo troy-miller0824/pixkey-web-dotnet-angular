@@ -1,13 +1,15 @@
 import { FormBuilder, FormControlName, FormGroup, Validators } from '@angular/forms';
-import { PixKey } from './../models/pixkey';
 import { AfterViewInit, Component, ElementRef, OnInit, ViewChildren } from '@angular/core';
-import { DisplayMessage, GenericValidator, ValidationMessages } from '../../utils/generic-form-validation';
-import { PixKeyService } from '../services/pixkey.service';
 import { ActivatedRoute, Router } from '@angular/router';
-import { ToastrService } from 'ngx-toastr';
 import { Observable, fromEvent, merge } from 'rxjs';
-import { documentValidator } from '../../utils/document-validation';
+
 import { NgxSpinnerService } from 'ngx-spinner';
+import { ToastrService } from 'ngx-toastr';
+
+import { PixKey } from './../models/pixkey';
+import { PixKeyService } from '../services/pixkey.service';
+import { DisplayMessage, GenericValidator, ValidationMessages } from 'src/app/utils/generic-form-validation';
+import { documentValidator } from 'src/app/utils/document-validation';
 
 @Component({
   selector: 'app-form',

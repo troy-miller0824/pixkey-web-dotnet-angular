@@ -1,7 +1,8 @@
 import { CanActivateFn, CanDeactivateFn, Router, ActivatedRouteSnapshot, RouterStateSnapshot } from "@angular/router";
-import { RegisterComponent } from "../register/register.component";
-import { LocalStorageUtils } from "../../utils/localstorage";
 import { inject } from "@angular/core";
+
+import { RegisterComponent } from "../register/register.component";
+import { LocalStorageUtils } from "src/app/utils/localstorage";
 
 export const canActivate: CanActivateFn = (route: ActivatedRouteSnapshot, state: RouterStateSnapshot) => {
   const localStorageUtils = inject(LocalStorageUtils);

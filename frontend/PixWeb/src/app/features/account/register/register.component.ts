@@ -1,13 +1,15 @@
-import { AccountService } from './../services/account.service';
+
 import { AfterViewInit, Component, ElementRef, OnInit, ViewChildren } from '@angular/core';
 import { FormBuilder, FormControl, FormControlName, FormGroup, Validators } from '@angular/forms';
+import { Observable, fromEvent, merge } from 'rxjs';
+import { Router } from '@angular/router';
 import { User } from '../models/user';
 
 import { CustomValidators } from '@narik/custom-validators';
-import { Observable, fromEvent, merge } from 'rxjs';
-import { Route, Router } from '@angular/router';
 import { ToastrService } from 'ngx-toastr';
-import { DisplayMessage, GenericValidator, ValidationMessages } from '../../utils/generic-form-validation';
+
+import { AccountService } from './../services/account.service';
+import { ValidationMessages, GenericValidator, DisplayMessage } from 'src/app/utils/generic-form-validation';
 
 @Component({
   selector: 'app-register',

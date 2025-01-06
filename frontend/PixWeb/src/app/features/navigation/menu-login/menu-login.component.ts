@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
-import { LocalStorageUtils } from '../../utils/localstorage';
 import { Router } from '@angular/router';
+import { LocalStorageUtils } from 'src/app/utils/localstorage';
 
 @Component({
   selector: 'app-menu-login',

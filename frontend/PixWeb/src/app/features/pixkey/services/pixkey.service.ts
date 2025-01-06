@@ -1,8 +1,9 @@
 import { Injectable } from "@angular/core";
-import { BaseService } from "../../services/base.service";
 import { HttpClient } from "@angular/common/http";
-import { PixKey } from "../models/pixkey";
 import { Observable, catchError, map } from "rxjs";
+
+import { BaseService } from "src/app/services/base.service";
+import { PixKey } from "../models/pixkey";
 
 @Injectable()
 export class PixKeyService extends BaseService {

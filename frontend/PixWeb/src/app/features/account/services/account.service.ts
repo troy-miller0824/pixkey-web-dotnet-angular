@@ -1,8 +1,9 @@
 import { Observable, catchError, map } from 'rxjs';
 import { HttpClient } from "@angular/common/http";
 import { Injectable } from "@angular/core";
+
 import { User } from "../models/user";
-import { BaseService } from '../../services/base.service';
+import { BaseService } from 'src/app/services/base.service';
 
 @Injectable()
 export class AccountService extends BaseService {
